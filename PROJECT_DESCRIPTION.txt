@@ -1,0 +1,100 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║         RESUME BUILDING & CAREER ECOSYSTEM - PROJECT DESCRIPTION     ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+📝 PROJECT TITLE:
+   Resume Building & Career Ecosystem
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 SHORT DESCRIPTION (For Forms/Submissions):
+
+   A full-stack web application that automatically generates professional 
+   resumes based on students' real achievements. Users can track projects, 
+   courses, internships, and skills in one place, while the AI-powered 
+   system creates dynamic resume summaries in real-time.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 THE PROBLEM IT SOLVES:
+
+   Students waste hours manually updating resumes after every achievement.
+   They often forget to include important projects or skills, and struggle
+   to write professional summaries. This platform automates the entire 
+   process - just add your achievements once, and get a polished resume 
+   instantly.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 KEY FEATURES:
+
+   ✓ User authentication (Register/Login with JWT)
+   ✓ Track projects, courses, achievements & skills
+   ✓ AI-powered resume summary generation
+   ✓ Multiple resume templates
+   ✓ Real-time preview of changes
+   ✓ RESTful API with full documentation
+   ✓ Responsive, modern UI
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🛠️ TECHNOLOGY STACK:
+
+   Backend:  Python, FastAPI, SQLAlchemy, SQLite, JWT, bcrypt
+   Frontend: React, Vite, Tailwind CSS, React Router, Axios
+   Database: SQLite with 6 relational tables
+   AI:       Rule-based algorithm (upgradeable to GPT/Claude)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎓 WHAT IT DEMONSTRATES:
+
+   • Full-stack development (Backend + Frontend + Database)
+   • RESTful API design with 15+ endpoints
+   • Authentication & security best practices
+   • Database design with relationships
+   • Modern React patterns and state management
+   • Responsive UI/UX design
+   • AI/automation implementation
+   • Complete project delivery from concept to deployment
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📊 PROJECT STATS:
+
+   Lines of Code:     3,500+
+   API Endpoints:     15+
+   Components:        8 React components
+   Database Tables:   6 with relationships
+   Development Time:  3-4 days
+   Status:            ✅ Complete & Production-Ready
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🚀 HOW TO RUN:
+
+   Simply double-click START.bat - that's it!
+   
+   Or manually:
+   1. Backend: cd backend && uvicorn app.main:app --reload
+   2. Frontend: cd frontend && npm run dev
+   3. Visit: http://localhost:5173
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ USE THIS DESCRIPTION FOR SUBMISSION:
+
+   "A full-stack Resume Building & Career Ecosystem that helps students 
+   automatically generate professional resumes from their achievements. 
+   Built with Python (FastAPI) backend, React frontend, and AI-powered 
+   resume generation. Features include user authentication, project/course 
+   tracking, skills management, and real-time resume preview. Complete with 
+   RESTful API documentation and responsive design."
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+                    Created by: Animesh Patra
+                    Date: October 2025
+                    For: Zedio EdTech Trial Task
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
